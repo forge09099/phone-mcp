@@ -1,0 +1,10 @@
+hidden_files/
+build/
+.gradle/
+local.properties
+.env
+*.pem
+*.key
+/DEV-LOG.md
+*.apk
+/*.png

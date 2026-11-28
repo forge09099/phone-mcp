@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_desc">Forge Phone MCP: lets Forge see the screen and perform taps, swipes and text input on this phone via MCP.</string>
+</resources>
